@@ -1,4 +1,3 @@
-Welcome to the peak-sounds wiki!
 
 1. get movie `.mkv` files (make sure they have subtitles track)
 
