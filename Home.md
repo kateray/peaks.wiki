@@ -15,7 +15,7 @@
 
 6. Sync the images
 
-`rsync -av --delete image-list.json kraykray@kraykray.dreamhosters.com:~/Peaks`
+`rsync -av --delete images kraykray@kraykray.dreamhosters.com:~/Peaks/peaks-images`
 
 7. Generate new image list
 
