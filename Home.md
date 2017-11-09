@@ -23,4 +23,6 @@
 
 `python make-image-list.py`
 
+crontab -e
+
 https://help.dreamhost.com/hc/en-us/articles/215489338-Installing-and-using-Python-s-virtualenv
