@@ -28,3 +28,11 @@
 crontab -e
 
 https://help.dreamhost.com/hc/en-us/articles/215489338-Installing-and-using-Python-s-virtualenv
+
+tweet an image: `python tweet.py`
+
+contents of crontab
+```
+MAILTO="kate@kateray.net"
+53 * * * * . /home/kraykray/Peaks/bin/activate && python /home/kraykray/tweet.py
+```
