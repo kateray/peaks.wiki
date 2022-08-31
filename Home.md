@@ -21,7 +21,6 @@
 
 `ssh kraykray.dreamhosters.com -lkraykray`
 
-`KXvs8Li6`
 
 `python make-image-list.py`
 
@@ -36,3 +35,5 @@ contents of crontab
 MAILTO="kate@kateray.net"
 53 * * * * . /home/kraykray/Peaks/bin/activate && python /home/kraykray/tweet.py
 ```
+
+You may need to remove .DS_Store
